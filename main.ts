@@ -6,6 +6,6 @@
  * and take profits earlier with tighter stops and trailing exits.
  */
 import { runBot } from './vendor/makefun-bot.ts'
-import { createStrategy, PARAMS_B } from './strategy.ts'
+import { createStrategy, PARAMS_B } from './engine.ts'
 
 await runBot(createStrategy(PARAMS_B))
